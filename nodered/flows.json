@@ -1,0 +1,381 @@
+[
+  {
+    "id": "tab_cps",
+    "type": "tab",
+    "label": "CPS futószalag",
+    "disabled": false,
+    "info": "MQTT monitor és statisztika"
+  },
+  {
+    "id": "broker",
+    "type": "mqtt-broker",
+    "name": "Mosquitto localhost",
+    "broker": "localhost",
+    "port": "1883",
+    "clientid": "nodered-cps-dashboard",
+    "autoConnect": true,
+    "usetls": false,
+    "protocolVersion": "4",
+    "keepalive": "60",
+    "cleansession": true,
+    "autoUnsubscribe": true,
+    "birthTopic": "",
+    "birthQos": "0",
+    "birthPayload": "",
+    "closeTopic": "",
+    "closeQos": "0",
+    "closePayload": "",
+    "willTopic": "",
+    "willQos": "0",
+    "willPayload": ""
+  },
+  {
+    "id": "ui_base",
+    "type": "ui-base",
+    "name": "CPS Dashboard",
+    "path": "/dashboard",
+    "appIcon": "factory",
+    "includeClientData": true,
+    "acceptsClientConfig": [
+      "ui-notification",
+      "ui-control"
+    ],
+    "showPathInSidebar": false,
+    "headerContent": "page",
+    "navigationStyle": "default",
+    "titleBarStyle": "default"
+  },
+  {
+    "id": "ui_theme",
+    "type": "ui-theme",
+    "name": "CPS Theme",
+    "colors": {
+      "surface": "#ffffff",
+      "primary": "#1565c0",
+      "bgPage": "#f4f6f8",
+      "groupBg": "#ffffff",
+      "groupOutline": "#d9e0e7"
+    },
+    "sizes": {
+      "density": "default",
+      "pagePadding": "12px",
+      "groupGap": "12px",
+      "groupBorderRadius": "4px",
+      "widgetGap": "12px"
+    }
+  },
+  {
+    "id": "3eb3cce614f540bf",
+    "type": "ui-page",
+    "name": "Üzemállapot",
+    "ui": "ui_base",
+    "path": "/",
+    "icon": "dashboard",
+    "layout": "grid",
+    "theme": "ui_theme",
+    "breakpoints": [
+      {
+        "name": "Default",
+        "px": "0",
+        "cols": "3"
+      },
+      {
+        "name": "Tablet",
+        "px": "576",
+        "cols": "6"
+      },
+      {
+        "name": "Desktop",
+        "px": "768",
+        "cols": "9"
+      }
+    ],
+    "order": 1
+  },
+  {
+    "id": "grp",
+    "type": "ui-group",
+    "name": "Futószalag monitor",
+    "page": "3eb3cce614f540bf",
+    "width": "9",
+    "height": "1",
+    "order": 1,
+    "showTitle": true,
+    "className": "",
+    "visible": "true",
+    "disabled": "false",
+    "groupType": "default"
+  },
+  {
+    "id": "in_sensor",
+    "type": "mqtt in",
+    "z": "tab_cps",
+    "name": "Szenzoradatok",
+    "topic": "factory/conveyor/sensor",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "broker",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 150,
+    "y": 100,
+    "wires": [
+      [
+        "fn_sensor"
+      ]
+    ]
+  },
+  {
+    "id": "fn_sensor",
+    "type": "function",
+    "z": "tab_cps",
+    "name": "Szenzorüzenet formázása",
+    "func": "const p=msg.payload||{}; msg.payload=`${p.product_id||'-'} | méret: ${p.size} | szín: ${p.color} | minőség: ${p.quality_score} | szenzor: ${p.sensor_status}`; return msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 390,
+    "y": 100,
+    "wires": [
+      [
+        "ui_sensor"
+      ]
+    ]
+  },
+  {
+    "id": "ui_sensor",
+    "type": "ui-text",
+    "z": "tab_cps",
+    "group": "grp",
+    "name": "Legutóbbi szenzoradat",
+    "label": "Legutóbbi termék",
+    "format": "{{msg.payload}}",
+    "layout": "row-spread",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#333333",
+    "wrap": true,
+    "className": "",
+    "value": "payload",
+    "valueType": "msg",
+    "x": 670,
+    "y": 100,
+    "wires": []
+  },
+  {
+    "id": "in_decision",
+    "type": "mqtt in",
+    "z": "tab_cps",
+    "name": "Minősítési döntések",
+    "topic": "factory/conveyor/decision",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "broker",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 170,
+    "y": 180,
+    "wires": [
+      [
+        "fn_decision"
+      ]
+    ]
+  },
+  {
+    "id": "fn_decision",
+    "type": "function",
+    "z": "tab_cps",
+    "name": "Döntés formázása",
+    "func": "const d=msg.payload||{}; msg.payload=`${d.product_id||'-'} → ${d.decision||'?' } (${(d.reasons||[]).join(', ')||'nincs hiba'})`; return msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 180,
+    "wires": [
+      [
+        "ui_decision"
+      ]
+    ]
+  },
+  {
+    "id": "ui_decision",
+    "type": "ui-text",
+    "z": "tab_cps",
+    "group": "grp",
+    "name": "Döntés",
+    "label": "Legutóbbi minősítés",
+    "format": "{{msg.payload}}",
+    "layout": "row-spread",
+    "style": false,
+    "font": "",
+    "fontSize": 16,
+    "color": "#333333",
+    "wrap": true,
+    "className": "",
+    "value": "payload",
+    "valueType": "msg",
+    "x": 650,
+    "y": 180,
+    "wires": []
+  },
+  {
+    "id": "in_metrics",
+    "type": "mqtt in",
+    "z": "tab_cps",
+    "name": "Mérőszámok",
+    "topic": "factory/conveyor/metrics",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "broker",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 150,
+    "y": 260,
+    "wires": [
+      [
+        "fn_metrics"
+      ]
+    ]
+  },
+  {
+    "id": "fn_metrics",
+    "type": "function",
+    "z": "tab_cps",
+    "name": "Mérőszámok szétbontása",
+    "func": "const totals = msg.payload;\nmsg.payload = [\n    { label: 'Elfogadott', count: totals.accepted },\n    { label: 'Selejt', count: totals.rejected },\n    { label: 'Szenzorhiba', count: totals.sensor_faults },\n    { label: 'Aktorhiba', count: totals.verification_errors }\n];\nreturn msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 400,
+    "y": 260,
+    "wires": [
+      [
+        "ui_chart"
+      ]
+    ]
+  },
+  {
+    "id": "ui_chart",
+    "type": "ui-chart",
+    "z": "tab_cps",
+    "group": "grp",
+    "name": "Darabszámok",
+    "label": "Feldolgozási statisztika",
+    "order": 3,
+    "chartType": "bar",
+    "category": "Darabszám",
+    "categoryType": "str",
+    "xAxisLabel": "Kategória",
+    "xAxisProperty": "label",
+    "xAxisPropertyType": "property",
+    "xAxisType": "category",
+    "yAxisLabel": "Darab",
+    "yAxisProperty": "count",
+    "yAxisPropertyType": "property",
+    "ymin": "0",
+    "ymax": "",
+    "bins": 10,
+    "action": "replace",
+    "stackSeries": false,
+    "pointShape": "circle",
+    "pointRadius": 4,
+    "showLegend": false,
+    "height": "5",
+    "removeOlder": 1,
+    "removeOlderUnit": "3600",
+    "removeOlderPoints": "",
+    "colors": [
+      "#1565c0",
+      "#ef6c00",
+      "#c62828"
+    ],
+    "textColor": [
+      "#666666"
+    ],
+    "textColorDefault": true,
+    "x": 660,
+    "y": 260,
+    "wires": [
+      []
+    ]
+  },
+  {
+    "id": "in_verify",
+    "type": "mqtt in",
+    "z": "tab_cps",
+    "name": "Aktor visszaellenőrzés",
+    "topic": "factory/conveyor/verification",
+    "qos": "1",
+    "datatype": "json",
+    "broker": "broker",
+    "nl": false,
+    "rap": true,
+    "rh": 0,
+    "inputs": 0,
+    "x": 180,
+    "y": 340,
+    "wires": [
+      [
+        "fn_verify"
+      ]
+    ]
+  },
+  {
+    "id": "fn_verify",
+    "type": "function",
+    "z": "tab_cps",
+    "name": "Visszaellenőrzés formázása",
+    "func": "const v=msg.payload||{}; msg.payload=`${v.product_id||'-'} | elvárt: ${v.expected_bin} | tényleges: ${v.actual_bin} | ${v.success?'SIKERES':'HIBA'}`; return msg;",
+    "outputs": 1,
+    "timeout": 0,
+    "noerr": 0,
+    "initialize": "",
+    "finalize": "",
+    "libs": [],
+    "x": 430,
+    "y": 340,
+    "wires": [
+      [
+        "ui_verify"
+      ]
+    ]
+  },
+  {
+    "id": "ui_verify",
+    "type": "ui-text",
+    "z": "tab_cps",
+    "group": "grp",
+    "name": "Aktor állapot",
+    "label": "Legutóbbi aktor-visszaellenőrzés",
+    "format": "{{msg.payload}}",
+    "layout": "row-spread",
+    "style": false,
+    "font": "",
+    "fontSize": 15,
+    "color": "#333333",
+    "wrap": true,
+    "className": "",
+    "value": "payload",
+    "valueType": "msg",
+    "x": 700,
+    "y": 340,
+    "wires": []
+  }
+]

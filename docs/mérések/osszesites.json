@@ -1,0 +1,81 @@
+{
+  "utc": "2026-12-03T13:03:12.795124+00:00",
+  "system": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.0",
+  "paho": "2.2.0",
+  "matplotlib": "3.11.2",
+  "broker": "mosquitto version 2.1.4",
+  "interval_s": 0.03,
+  "runs": [
+    {
+      "run": "s42",
+      "seed": 42,
+      "actuator_seed": 7,
+      "processed": 100,
+      "accepted": 16,
+      "rejected": 84,
+      "sensor_faults": 0,
+      "verified": 100,
+      "verification_errors": 0
+    },
+    {
+      "run": "s43",
+      "seed": 43,
+      "actuator_seed": 8,
+      "processed": 100,
+      "accepted": 10,
+      "rejected": 90,
+      "sensor_faults": 7,
+      "verified": 100,
+      "verification_errors": 3
+    },
+    {
+      "run": "s44",
+      "seed": 44,
+      "actuator_seed": 9,
+      "processed": 100,
+      "accepted": 9,
+      "rejected": 91,
+      "sensor_faults": 7,
+      "verified": 100,
+      "verification_errors": 4
+    },
+    {
+      "run": "teszt",
+      "seed": 42,
+      "actuator_seed": 31,
+      "processed": 13,
+      "accepted": 4,
+      "rejected": 9,
+      "sensor_faults": 6,
+      "verified": 13,
+      "verification_errors": 1
+    }
+  ],
+  "timing_ms": {
+    "processing_ms": {
+      "mean": 0.021463333333333334,
+      "median": 0.0178,
+      "p95": 0.0423,
+      "maximum": 0.1666
+    },
+    "ingress_ms": {
+      "mean": 0.4890176666666667,
+      "median": 0.42384999999999995,
+      "p95": 0.8914,
+      "maximum": 3.7939
+    },
+    "decision_ms": {
+      "mean": 1.362075,
+      "median": 1.21265,
+      "p95": 2.4879,
+      "maximum": 4.7986
+    },
+    "verification_ms": {
+      "mean": 1.8588523333333333,
+      "median": 1.57015,
+      "p95": 3.4824,
+      "maximum": 8.4458
+    }
+  }
+}

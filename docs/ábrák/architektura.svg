@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="633.6pt" height="302.4pt" viewBox="0 0 633.6 302.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T14:04:51.771895</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.4 
+L 633.6 302.4 
+L 633.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.864 118.728 
+L 191.52 118.728 
+L 191.52 30.168 
+L 9.864 30.168 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #f1f6f5; stroke: #23615f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 229.104 118.728 
+L 379.44 118.728 
+L 379.44 30.168 
+L 229.104 30.168 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #f1f6f5; stroke: #23615f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 423.288 118.728 
+L 623.736 118.728 
+L 623.736 30.168 
+L 423.288 30.168 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #f1f6f5; stroke: #23615f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 197.784 272.232 
+L 410.76 272.232 
+L 410.76 192.528 
+L 197.784 192.528 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #f1f6f5; stroke: #23615f; stroke-width: 1.3; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 193.515732 74.448 
+Q 210.308512 74.448 225.75965 74.448 
+" clip-path="url(#p756c8f8dd5)" style="fill: none; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 220.95965 72.048 
+L 225.75965 74.448 
+L 220.95965 76.848 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #233742; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 381.439173 62.64 
+Q 401.363598 62.64 419.946382 62.64 
+" clip-path="url(#p756c8f8dd5)" style="fill: none; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 415.146382 60.24 
+L 419.946382 62.64 
+L 415.146382 65.04 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #233742; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 421.288827 95.112 
+Q 401.364402 95.112 382.781618 95.112 
+" clip-path="url(#p756c8f8dd5)" style="fill: none; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 387.581618 97.512 
+L 382.781618 95.112 
+L 387.581618 92.712 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #233742; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 304.272 120.732456 
+Q 304.272 155.628929 304.272 189.183761 
+" clip-path="url(#p756c8f8dd5)" style="fill: none; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 306.672 184.383761 
+L 304.272 189.183761 
+L 301.872 184.383761 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #233742; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 412.757262 236.808 
+Q 435.814688 236.808 457.530473 236.808 
+" clip-path="url(#p756c8f8dd5)" style="fill: none; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+    <path d="M 452.730473 234.408 
+L 457.530473 236.808 
+L 452.730473 239.208 
+z
+" clip-path="url(#p756c8f8dd5)" style="fill: #233742; stroke: #233742; stroke-width: 1.2; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23615f" x="100.692" y="51.989091" transform="rotate(-0 100.692 51.989091)">«component»</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="100.692" y="75.148856" transform="rotate(-0 100.692 75.148856)">Folyamatszimulátor</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="100.692" y="99.386047" transform="rotate(-0 100.692 99.386047)">szalag, termék, érzékelők</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23615f" x="304.272" y="51.989091" transform="rotate(-0 304.272 51.989091)">«component»</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="304.272" y="74.908856" transform="rotate(-0 304.272 74.908856)">Mosquitto</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="304.272" y="99.185656" transform="rotate(-0 304.272 99.185656)">MQTT 3.1.1 • TCP</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23615f" x="523.512" y="51.989091" transform="rotate(-0 523.512 51.989091)">«component»</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="523.512" y="75.148856" transform="rotate(-0 523.512 75.148856)">Minőségellenőrző</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="523.512" y="99.386047" transform="rotate(-0 523.512 99.386047)">minősítés, terelő, ellenőrzés</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #23615f" x="304.272" y="212.400771" transform="rotate(-0 304.272 212.400771)">«component»</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="304.272" y="233.346536" transform="rotate(-0 304.272 233.346536)">Megjelenítés</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="304.272" y="254.904047" transform="rotate(-0 304.272 254.904047)">Python vagy Node-RED</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="97.56" y="136.44" transform="rotate(-0 97.56 136.44)">Küld: sensor, status</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="523.512" y="139.392" transform="rotate(-0 523.512 139.392)">Fogad: sensor</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="523.512" y="157.104" transform="rotate(-0 523.512 157.104)">Küld: decision, actuator,</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle" x="523.512" y="174.816" transform="rotate(-0 523.512 174.816)">verification, metrics</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end" x="291.744" y="165.96" transform="rotate(-0 291.744 165.96)">események</text>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #233742" x="492.192" y="242.837852" transform="rotate(-0 492.192 242.837852)">Kezelő</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p756c8f8dd5">
+   <rect x="3.6" y="3.6" width="626.4" height="295.2"/>
+  </clipPath>
+ </defs>
+</svg>

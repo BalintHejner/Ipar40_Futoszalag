@@ -1,0 +1,110 @@
+{
+  "utc": "2026-12-12T17:43:28.024580+00:00",
+  "system": "Windows-10-10.0.19045-SP0",
+  "python": "3.11.0",
+  "paho": "2.2.0",
+  "matplotlib": "3.8.4",
+  "broker": "mosquitto version 2.1.4",
+  "interval_s": 0.03,
+  "runs": [
+    {
+      "run": "s42",
+      "seed": 42,
+      "actuator_seed": 7,
+      "processed": 100,
+      "accepted": 16,
+      "rejected": 84,
+      "sensor_faults": 0,
+      "verified": 100,
+      "verification_errors": 0
+    },
+    {
+      "run": "s43",
+      "seed": 43,
+      "actuator_seed": 8,
+      "processed": 100,
+      "accepted": 10,
+      "rejected": 90,
+      "sensor_faults": 7,
+      "verified": 100,
+      "verification_errors": 3
+    },
+    {
+      "run": "s44",
+      "seed": 44,
+      "actuator_seed": 9,
+      "processed": 100,
+      "accepted": 9,
+      "rejected": 91,
+      "sensor_faults": 7,
+      "verified": 100,
+      "verification_errors": 4
+    },
+    {
+      "run": "teszt",
+      "seed": 42,
+      "actuator_seed": 31,
+      "processed": 13,
+      "accepted": 4,
+      "rejected": 9,
+      "sensor_faults": 6,
+      "verified": 13,
+      "verification_errors": 1
+    }
+  ],
+  "comparison": {
+    "products": 300,
+    "injected_faults": 7,
+    "monitors": {
+      "command_alarm": {
+        "detected": 0,
+        "missed": 7,
+        "false_alarms": 0
+      },
+      "feedback_alarm": {
+        "detected": 7,
+        "missed": 0,
+        "false_alarms": 0
+      }
+    },
+    "paired_feedback_minus_command_ms": {
+      "mean": 1.469305,
+      "median": 0.7997,
+      "p95": 1.2610999999999999,
+      "maximum": 94.5306
+    },
+    "feedback_over_interval": 3
+  },
+  "timing_ms": {
+    "processing_ms": {
+      "mean": 0.027161666666666667,
+      "median": 0.0271,
+      "p95": 0.0358,
+      "maximum": 0.0545
+    },
+    "ingress_ms": {
+      "mean": 0.5156426666666667,
+      "median": 0.41345,
+      "p95": 0.7944,
+      "maximum": 11.3319
+    },
+    "decision_ms": {
+      "mean": 1.6369993333333333,
+      "median": 1.54545,
+      "p95": 2.1159,
+      "maximum": 12.4195
+    },
+    "command_ms": {
+      "mean": 2.1021003333333335,
+      "median": 2.031,
+      "p95": 2.5304,
+      "maximum": 13.0768
+    },
+    "verification_ms": {
+      "mean": 3.5714053333333333,
+      "median": 2.877,
+      "p95": 3.5157,
+      "maximum": 96.2423
+    }
+  }
+}

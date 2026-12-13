@@ -2,8 +2,6 @@
 
 A Python-program méretet, színt és minőségi pontszámot állít elő a virtuális szalagon haladó termékekhez. A Mosquitto MQTT-broker továbbítja a mérést a minőségellenőrzőhöz. Egy külön MQTT-kliens hajtja végre a terelőparancsot és közli a szimulált rekeszállapotot. A kezelő az élő Python-műszerfalon követheti a döntést, a visszaigazolást és a téves terelések számát.
 
-[Műszaki jelentés](docs/MBQLEL_Hejner_Bálint_esszé.docx) · [Helyben lejátszható bemutató](docs/bemutato.mp4) · [Mérési összesítés](docs/mérések_v2/osszesites.json)
-
 ## Indítás Windows alatt
 
 A december 12-i mérés Python 3.11.0, Mosquitto 2.1.4, Paho MQTT 2.2.0 és Matplotlib 3.8.4 környezetben készült. Az élő felülethez interaktív Matplotlib-háttér szükséges (például a Python telepítőjének Tcl/Tk összetevője). Az alábbi PowerShell-parancsok a projekt kibontott gyökérmappájában futnak. A Python és a Mosquitto telepítése után hozz létre saját környezetet.
